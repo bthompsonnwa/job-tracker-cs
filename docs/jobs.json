@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-20T19:51",
+  "last_updated": "2026-11-21T18:57",
   "jobs": [
     {
       "id": "d9af7f0bda7f",
@@ -10,7 +10,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted Yesterday",
+      "posted_date": "Posted 2 Days Ago",
       "first_seen": "2026-11-19"
     },
     {
@@ -36,6 +36,18 @@
       "match_reason": "teller",
       "posted_date": "",
       "first_seen": "2026-11-17"
+    },
+    {
+      "id": "8951ee63f8b7",
+      "title": "Teller - 18914",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18914%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-11-21"
     },
     {
       "id": "415274c7f6b1",
@@ -96,18 +108,6 @@
       "match_reason": "loan officer",
       "posted_date": "",
       "first_seen": "2026-11-04"
-    },
-    {
-      "id": "9a3e1777d9d1",
-      "title": "Senior Credit Analyst/Underwriter",
-      "district": "Centennial Bank",
-      "location": "",
-      "url": "https://recruiting.ultipro.com/CEN1011CENBA/JobBoard/51298f34-52ec-478d-bafa-d62ea4ea8c52/OpportunityDetail?opportunityId=6b20b652-7263-4b39-a38c-4ef5bc3a726a",
-      "platform": "UltiPro",
-      "category": "banking",
-      "match_reason": "credit analyst",
-      "posted_date": "",
-      "first_seen": "2026-11-20"
     },
     {
       "id": "cc82b0d4007b",
