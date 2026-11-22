@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-21T18:57",
+  "last_updated": "2026-11-22T19:18",
   "jobs": [
     {
       "id": "d9af7f0bda7f",
@@ -10,7 +10,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted 2 Days Ago",
+      "posted_date": "Posted 3 Days Ago",
       "first_seen": "2026-11-19"
     },
     {
@@ -168,6 +168,54 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-11-18"
+    },
+    {
+      "id": "8a4ca86ff23e",
+      "title": "Front Desk Coordinator III Schmieding Developmental Center (Springdale, AR)",
+      "district": "UAMS (NWA campuses)",
+      "location": "2 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Front-Desk-Coordinator-III-Schmieding-Developmental-Center--Springdale--AR-_R0093753-2",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "front desk",
+      "posted_date": "Posted 5 Days Ago",
+      "first_seen": "2026-11-22"
+    },
+    {
+      "id": "8174826764e0",
+      "title": "Patient Representative (Northwest, AR)",
+      "district": "UAMS (NWA campuses)",
+      "location": "3 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Patient-Representative--Northwest--AR-_R0093856-2",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "patient representative",
+      "posted_date": "Posted 9 Days Ago",
+      "first_seen": "2026-11-22"
+    },
+    {
+      "id": "65cb0cfb1983",
+      "title": "Account Service Representative Senior",
+      "district": "AR Blue Cross",
+      "location": "Northwest Arkansas Corporate Building",
+      "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Northwest-Arkansas-Corporate-Building/Marketing-Service-Representative-Senior_R0013850",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "service representative",
+      "posted_date": "Posted 12 Days Ago",
+      "first_seen": "2026-11-22"
+    },
+    {
+      "id": "e807e4a100cb",
+      "title": "Medical Management & Outreach Support Specialist",
+      "district": "AR Blue Cross",
+      "location": "6 Locations",
+      "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Arkansas-Remote/Medical-Management---Outreach-Support-Specialist_R0013854",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "support specialist",
+      "posted_date": "Posted 18 Days Ago",
+      "first_seen": "2026-11-22"
     }
   ],
   "sources": [
