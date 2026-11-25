@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-24T22:10",
+  "last_updated": "2026-11-25T21:26",
   "jobs": [
     {
       "id": "e2ca6e574c89",
@@ -10,7 +10,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "dispatch",
-      "posted_date": "Posted Today",
+      "posted_date": "Posted Yesterday",
       "first_seen": "2026-11-24"
     },
     {
@@ -22,8 +22,20 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted Yesterday",
+      "posted_date": "Posted 2 Days Ago",
       "first_seen": "2026-11-23"
+    },
+    {
+      "id": "c9d5e80f3ba5",
+      "title": "Teller - 18934",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18934%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-11-25"
     },
     {
       "id": "3ce96fe0c945",
@@ -74,30 +86,6 @@
       "first_seen": "2026-10-01"
     },
     {
-      "id": "bf925921cfd9",
-      "title": "Mortgage Loan Officer - North Carolina - Multiple Locations",
-      "district": "Regions Bank",
-      "location": "",
-      "url": "https://careers.regions.com/us/en/job/R105669/Mortgage-Loan-Officer-North-Carolina-Multiple-Locations",
-      "platform": "Regions",
-      "category": "banking",
-      "match_reason": "loan officer",
-      "posted_date": "",
-      "first_seen": "2026-10-28"
-    },
-    {
-      "id": "f702c27eb24c",
-      "title": "Mortgage Loan Officer - Arkansas - Multiple Locations",
-      "district": "Regions Bank",
-      "location": "Rogers, Arkansas",
-      "url": "https://careers.regions.com/us/en/job/R105655/Mortgage-Loan-Officer-Arkansas-Multiple-Locations",
-      "platform": "Regions",
-      "category": "banking",
-      "match_reason": "loan officer",
-      "posted_date": "",
-      "first_seen": "2026-11-04"
-    },
-    {
       "id": "cc82b0d4007b",
       "title": "(2)Part-Time Recreation Worker I/II/III- Front Desk",
       "district": "Bentonville (City)",
@@ -134,6 +122,18 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "426c4f63bfd1",
+      "title": "Dispatcher",
+      "district": "Springdale (City)",
+      "location": "Springdale, AR",
+      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5546776/dispatcher",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "dispatch",
+      "posted_date": "",
+      "first_seen": "2026-11-25"
+    },
+    {
       "id": "e352c089f58b",
       "title": "Front Desk - Part Time",
       "district": "Springdale (City)",
@@ -144,66 +144,6 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-11-18"
-    },
-    {
-      "id": "a71916046667",
-      "title": "GME Program Coordinator",
-      "district": "UAMS (NWA campuses)",
-      "location": "UAMS",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/GME-Program-Coordinator_R0094208",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "program coordinator",
-      "posted_date": "Posted Today",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "id": "8a4ca86ff23e",
-      "title": "Front Desk Coordinator III Schmieding Developmental Center (Springdale, AR)",
-      "district": "UAMS (NWA campuses)",
-      "location": "2 Locations",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Front-Desk-Coordinator-III-Schmieding-Developmental-Center--Springdale--AR-_R0093753-2",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "front desk",
-      "posted_date": "Posted 7 Days Ago",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "id": "8174826764e0",
-      "title": "Patient Representative (Northwest, AR)",
-      "district": "UAMS (NWA campuses)",
-      "location": "3 Locations",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Patient-Representative--Northwest--AR-_R0093856-2",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "patient representative",
-      "posted_date": "Posted 11 Days Ago",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "id": "65cb0cfb1983",
-      "title": "Account Service Representative Senior",
-      "district": "AR Blue Cross",
-      "location": "Northwest Arkansas Corporate Building",
-      "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Northwest-Arkansas-Corporate-Building/Marketing-Service-Representative-Senior_R0013850",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "service representative",
-      "posted_date": "Posted 14 Days Ago",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "id": "e807e4a100cb",
-      "title": "Medical Management & Outreach Support Specialist",
-      "district": "AR Blue Cross",
-      "location": "6 Locations",
-      "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Arkansas-Remote/Medical-Management---Outreach-Support-Specialist_R0013854",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "support specialist",
-      "posted_date": "Posted 20 Days Ago",
-      "first_seen": "2026-11-24"
     }
   ],
   "sources": [
