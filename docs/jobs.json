@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-26T21:13",
+  "last_updated": "2026-11-27T20:58",
   "jobs": [
     {
       "id": "e2ca6e574c89",
@@ -10,20 +10,8 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "dispatch",
-      "posted_date": "Posted 2 Days Ago",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "id": "144c2916c325",
-      "title": "Nights Customer Experience Support",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate A & Marketing",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Customer-Experience-Support_00641364",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "customer experience",
       "posted_date": "Posted 3 Days Ago",
-      "first_seen": "2026-11-23"
+      "first_seen": "2026-11-24"
     },
     {
       "id": "c9d5e80f3ba5",
@@ -60,18 +48,6 @@
       "match_reason": "teller",
       "posted_date": "",
       "first_seen": "2026-11-19"
-    },
-    {
-      "id": "c04e347c0cb3",
-      "title": "Teller - 18868",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18868%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-11-26"
     },
     {
       "id": "1fbf353f1262",
@@ -168,42 +144,6 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-11-18"
-    },
-    {
-      "id": "a71916046667",
-      "title": "GME Program Coordinator",
-      "district": "UAMS (NWA campuses)",
-      "location": "UAMS",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/GME-Program-Coordinator_R0094208",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "program coordinator",
-      "posted_date": "Posted 2 Days Ago",
-      "first_seen": "2026-11-26"
-    },
-    {
-      "id": "8a4ca86ff23e",
-      "title": "Front Desk Coordinator III Schmieding Developmental Center (Springdale, AR)",
-      "district": "UAMS (NWA campuses)",
-      "location": "2 Locations",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Front-Desk-Coordinator-III-Schmieding-Developmental-Center--Springdale--AR-_R0093753-2",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "front desk",
-      "posted_date": "Posted 9 Days Ago",
-      "first_seen": "2026-11-26"
-    },
-    {
-      "id": "8174826764e0",
-      "title": "Patient Representative (Northwest, AR)",
-      "district": "UAMS (NWA campuses)",
-      "location": "3 Locations",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Patient-Representative--Northwest--AR-_R0093856-2",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "patient representative",
-      "posted_date": "Posted 13 Days Ago",
-      "first_seen": "2026-11-26"
     }
   ],
   "sources": [
