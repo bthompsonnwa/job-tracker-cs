@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-11-27T20:58",
+  "last_updated": "2026-11-28T19:52",
   "jobs": [
-    {
-      "id": "e2ca6e574c89",
-      "title": "Dispatcher",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate B & C",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Dispatcher_00653725",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "dispatch",
-      "posted_date": "Posted 3 Days Ago",
-      "first_seen": "2026-11-24"
-    },
     {
       "id": "c9d5e80f3ba5",
       "title": "Teller - 18934",
@@ -38,18 +26,6 @@
       "first_seen": "2026-11-24"
     },
     {
-      "id": "89d7b5993e97",
-      "title": "Teller (Part-Time) - 18910",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18910%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-11-19"
-    },
-    {
       "id": "1fbf353f1262",
       "title": "Teller (Floater) - 18871",
       "district": "Arvest Bank",
@@ -60,6 +36,18 @@
       "match_reason": "teller",
       "posted_date": "",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "fbb9b0284efe",
+      "title": "Teller - 18788",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18788%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-11-28"
     },
     {
       "id": "28da52523676",
@@ -108,42 +96,6 @@
       "match_reason": "administrative assistant",
       "posted_date": "",
       "first_seen": "2026-10-21"
-    },
-    {
-      "id": "54080e010b43",
-      "title": "Dispatcher I (Shift: 2pm-10pm) 2026 - 03197",
-      "district": "Fayetteville (City)",
-      "location": "Fayetteville, AR",
-      "url": "https://www.governmentjobs.com/careers/fayettevillear/jobs/5549129/dispatcher-i-shift-2pm-10pm-2026-03197",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "dispatch",
-      "posted_date": "",
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "426c4f63bfd1",
-      "title": "Dispatcher",
-      "district": "Springdale (City)",
-      "location": "Springdale, AR",
-      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5546776/dispatcher",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "dispatch",
-      "posted_date": "",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "id": "e352c089f58b",
-      "title": "Front Desk - Part Time",
-      "district": "Springdale (City)",
-      "location": "Springdale, AR",
-      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5503203/front-desk-part-time",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "front desk",
-      "posted_date": "",
-      "first_seen": "2026-11-18"
     }
   ],
   "sources": [
