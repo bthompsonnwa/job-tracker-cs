@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-11-29T20:14",
+  "last_updated": "2026-12-01T01:33",
   "jobs": [
+    {
+      "id": "df319f1e7ae1",
+      "title": "Weekends Customer Experience Support",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate B & C",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Weekends-Customer-Experience-Support_00654437",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "customer experience",
+      "posted_date": "Posted Today",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "4ae38f839b30",
+      "title": "Customer Experience Account Manager",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate B & C",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Account-Manager_00648510-1",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "customer experience",
+      "posted_date": "Posted Today",
+      "first_seen": "2026-12-01"
+    },
     {
       "id": "c9d5e80f3ba5",
       "title": "Teller - 18934",
@@ -24,6 +48,18 @@
       "match_reason": "teller",
       "posted_date": "",
       "first_seen": "2026-11-24"
+    },
+    {
+      "id": "a4530c542603",
+      "title": "Teller (Floater) - 18903",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18903%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "1fbf353f1262",
@@ -110,18 +146,6 @@
       "first_seen": "2026-11-29"
     },
     {
-      "id": "426c4f63bfd1",
-      "title": "Dispatcher",
-      "district": "Springdale (City)",
-      "location": "Springdale, AR",
-      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5546776/dispatcher",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "dispatch",
-      "posted_date": "",
-      "first_seen": "2026-11-29"
-    },
-    {
       "id": "e352c089f58b",
       "title": "Front Desk - Part Time",
       "district": "Springdale (City)",
@@ -134,16 +158,16 @@
       "first_seen": "2026-11-29"
     },
     {
-      "id": "65cb0cfb1983",
-      "title": "Account Service Representative Senior",
-      "district": "AR Blue Cross",
-      "location": "Northwest Arkansas Corporate Building",
-      "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Northwest-Arkansas-Corporate-Building/Marketing-Service-Representative-Senior_R0013850",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "service representative",
-      "posted_date": "Posted 19 Days Ago",
-      "first_seen": "2026-11-29"
+      "id": "061139fc6caf",
+      "title": "Secretary / Receptionist",
+      "district": "Springdale (City)",
+      "location": "Springdale, AR",
+      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5563602/secretary-receptionist",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "receptionist",
+      "posted_date": "",
+      "first_seen": "2026-12-01"
     }
   ],
   "sources": [
