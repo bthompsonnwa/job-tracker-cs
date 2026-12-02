@@ -1,53 +1,17 @@
 {
-  "last_updated": "2026-12-01T01:33",
+  "last_updated": "2026-12-02T10:33",
   "jobs": [
     {
-      "id": "df319f1e7ae1",
-      "title": "Weekends Customer Experience Support",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate B & C",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Weekends-Customer-Experience-Support_00654437",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "customer experience",
-      "posted_date": "Posted Today",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "id": "4ae38f839b30",
-      "title": "Customer Experience Account Manager",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate B & C",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Account-Manager_00648510-1",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "customer experience",
-      "posted_date": "Posted Today",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "id": "c9d5e80f3ba5",
-      "title": "Teller - 18934",
+      "id": "fb6080181648",
+      "title": "Teller - 18970",
       "district": "Arvest Bank",
       "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18934%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18970%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
       "platform": "Infor",
       "category": "banking",
       "match_reason": "teller",
       "posted_date": "",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "id": "3ce96fe0c945",
-      "title": "Teller - 18927",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18927%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-11-24"
+      "first_seen": "2026-12-02"
     },
     {
       "id": "a4530c542603",
@@ -132,42 +96,6 @@
       "match_reason": "administrative assistant",
       "posted_date": "",
       "first_seen": "2026-10-21"
-    },
-    {
-      "id": "54080e010b43",
-      "title": "Dispatcher I (Shift: 2pm-10pm) 2026 - 03197",
-      "district": "Fayetteville (City)",
-      "location": "Fayetteville, AR",
-      "url": "https://www.governmentjobs.com/careers/fayettevillear/jobs/5549129/dispatcher-i-shift-2pm-10pm-2026-03197",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "dispatch",
-      "posted_date": "",
-      "first_seen": "2026-11-29"
-    },
-    {
-      "id": "e352c089f58b",
-      "title": "Front Desk - Part Time",
-      "district": "Springdale (City)",
-      "location": "Springdale, AR",
-      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5503203/front-desk-part-time",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "front desk",
-      "posted_date": "",
-      "first_seen": "2026-11-29"
-    },
-    {
-      "id": "061139fc6caf",
-      "title": "Secretary / Receptionist",
-      "district": "Springdale (City)",
-      "location": "Springdale, AR",
-      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5563602/secretary-receptionist",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "receptionist",
-      "posted_date": "",
-      "first_seen": "2026-12-01"
     }
   ],
   "sources": [
