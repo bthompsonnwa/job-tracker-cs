@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-02T10:33",
+  "last_updated": "2026-12-03T14:50",
   "jobs": [
+    {
+      "id": "e48b1e0f4a2a",
+      "title": "Customer Experience Account Manager",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate B & C",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Account-Manager_00654815",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "customer experience",
+      "posted_date": "Posted Today",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "c83ae99f1832",
+      "title": "Casualty Claims Specialist I",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate E",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-E/Casualty-Claims-Specialist-I_00650581",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "claims specialist",
+      "posted_date": "Posted 2 Days Ago",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "7376a0529102",
+      "title": "Teller - 18937",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18937%2C9%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-03"
+    },
     {
       "id": "fb6080181648",
       "title": "Teller - 18970",
@@ -96,6 +132,54 @@
       "match_reason": "administrative assistant",
       "posted_date": "",
       "first_seen": "2026-10-21"
+    },
+    {
+      "id": "30c9c6b4e911",
+      "title": "Dispatcher I (Shift: 10pm-6am) 2026 - 03202",
+      "district": "Fayetteville (City)",
+      "location": "Fayetteville, AR",
+      "url": "https://www.governmentjobs.com/careers/fayettevillear/jobs/5564721/dispatcher-i-shift-10pm-6am-2026-03202",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "dispatch",
+      "posted_date": "",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "54080e010b43",
+      "title": "Dispatcher I (Shift: 2pm-10pm) 2026 - 03197",
+      "district": "Fayetteville (City)",
+      "location": "Fayetteville, AR",
+      "url": "https://www.governmentjobs.com/careers/fayettevillear/jobs/5549129/dispatcher-i-shift-2pm-10pm-2026-03197",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "dispatch",
+      "posted_date": "",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "e352c089f58b",
+      "title": "Front Desk - Part Time",
+      "district": "Springdale (City)",
+      "location": "Springdale, AR",
+      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5503203/front-desk-part-time",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "front desk",
+      "posted_date": "",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "061139fc6caf",
+      "title": "Secretary / Receptionist",
+      "district": "Springdale (City)",
+      "location": "Springdale, AR",
+      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5563602/secretary-receptionist",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "receptionist",
+      "posted_date": "",
+      "first_seen": "2026-12-03"
     }
   ],
   "sources": [
