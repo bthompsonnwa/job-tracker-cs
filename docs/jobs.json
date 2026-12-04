@@ -1,29 +1,65 @@
 {
-  "last_updated": "2026-12-03T14:50",
+  "last_updated": "2026-12-04T20:36",
   "jobs": [
     {
-      "id": "e48b1e0f4a2a",
-      "title": "Customer Experience Account Manager",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate B & C",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Account-Manager_00654815",
-      "platform": "Workday",
+      "id": "0c65a1bca89e",
+      "title": "Compliance Coordinator I - Human Resources",
+      "district": "ArcBest",
+      "location": "Fort Smith, AR",
+      "url": "https://careers.arcb.com/careersmarketplace/JobDetail/Fort-Smith-United-States-Compliance-Coordinator-I-Human-Resources/29799",
+      "platform": "CareersMarketplace",
       "category": "freight",
-      "match_reason": "customer experience",
-      "posted_date": "Posted Today",
-      "first_seen": "2026-12-03"
+      "match_reason": "compliance coordinator",
+      "posted_date": "",
+      "first_seen": "2026-12-04"
     },
     {
-      "id": "c83ae99f1832",
-      "title": "Casualty Claims Specialist I",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate E",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-E/Casualty-Claims-Specialist-I_00650581",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "claims specialist",
-      "posted_date": "Posted 2 Days Ago",
-      "first_seen": "2026-12-03"
+      "id": "03bde6b9cef7",
+      "title": "Teller (Bilingual) - 18978",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18978%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "386d4db96bd9",
+      "title": "Teller - 18979",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18979%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "c77ee85b7e4a",
+      "title": "Teller (Floater) - 18977",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18977%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "bc6a25e83662",
+      "title": "Teller - 18976",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18976%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-04"
     },
     {
       "id": "7376a0529102",
@@ -50,40 +86,16 @@
       "first_seen": "2026-12-02"
     },
     {
-      "id": "a4530c542603",
-      "title": "Teller (Floater) - 18903",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18903%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
+      "id": "1c275edac974",
+      "title": "Teller - Part Time",
+      "district": "First National Bank",
+      "location": "Fort Smith, AR",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710755",
+      "platform": "Paylocity",
       "category": "banking",
       "match_reason": "teller",
       "posted_date": "",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "id": "1fbf353f1262",
-      "title": "Teller (Floater) - 18871",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18871%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-11-26"
-    },
-    {
-      "id": "fbb9b0284efe",
-      "title": "Teller - 18788",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18788%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-11-28"
+      "first_seen": "2026-12-04"
     },
     {
       "id": "28da52523676",
@@ -146,6 +158,18 @@
       "first_seen": "2026-12-03"
     },
     {
+      "id": "f70b89581bbf",
+      "title": "Dispatcher I (Shift: 10pm-6am) 2026 - 03203",
+      "district": "Fayetteville (City)",
+      "location": "Fayetteville, AR",
+      "url": "https://www.governmentjobs.com/careers/fayettevillear/jobs/5568609/dispatcher-i-shift-10pm-6am-2026-03203",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "dispatch",
+      "posted_date": "",
+      "first_seen": "2026-12-04"
+    },
+    {
       "id": "54080e010b43",
       "title": "Dispatcher I (Shift: 2pm-10pm) 2026 - 03197",
       "district": "Fayetteville (City)",
@@ -170,16 +194,28 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "061139fc6caf",
-      "title": "Secretary / Receptionist",
+      "id": "8ff7abf1367b",
+      "title": "Receptionist/Clerical",
       "district": "Springdale (City)",
       "location": "Springdale, AR",
-      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5563602/secretary-receptionist",
+      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5563602/receptionist-clerical",
       "platform": "GovernmentJobs",
       "category": "community",
       "match_reason": "receptionist",
       "posted_date": "",
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "4229a1f5d33b",
+      "title": "Project Coordinator- ACWIH",
+      "district": "UAMS (NWA campuses)",
+      "location": "3 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Project-Coordinator--ACWIH_R0094269",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "project coordinator",
+      "posted_date": "Posted Today",
+      "first_seen": "2026-12-04"
     }
   ],
   "sources": [
