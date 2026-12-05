@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T20:36",
+  "last_updated": "2026-12-05T20:09",
   "jobs": [
     {
       "id": "0c65a1bca89e",
@@ -72,18 +72,6 @@
       "match_reason": "teller",
       "posted_date": "",
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "fb6080181648",
-      "title": "Teller - 18970",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18970%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-12-02"
     },
     {
       "id": "1c275edac974",
@@ -203,18 +191,6 @@
       "category": "community",
       "match_reason": "receptionist",
       "posted_date": "",
-      "first_seen": "2026-12-04"
-    },
-    {
-      "id": "4229a1f5d33b",
-      "title": "Project Coordinator- ACWIH",
-      "district": "UAMS (NWA campuses)",
-      "location": "3 Locations",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Project-Coordinator--ACWIH_R0094269",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "project coordinator",
-      "posted_date": "Posted Today",
       "first_seen": "2026-12-04"
     }
   ],
