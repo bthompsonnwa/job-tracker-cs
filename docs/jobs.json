@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-06T20:09",
+  "last_updated": "2026-12-08T01:39",
   "jobs": [
     {
-      "id": "0c65a1bca89e",
-      "title": "Compliance Coordinator I - Human Resources",
-      "district": "ArcBest",
-      "location": "Fort Smith, AR",
-      "url": "https://careers.arcb.com/careersmarketplace/JobDetail/Fort-Smith-United-States-Compliance-Coordinator-I-Human-Resources/29799",
-      "platform": "CareersMarketplace",
+      "id": "18cb677c5b75",
+      "title": "OSD/Cargo Claims Specialist",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate E",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-E/Cargo-Claims-Examiner-I_00648686",
+      "platform": "Workday",
       "category": "freight",
-      "match_reason": "compliance coordinator",
-      "posted_date": "",
-      "first_seen": "2026-12-04"
+      "match_reason": "claims specialist",
+      "posted_date": "Posted Today",
+      "first_seen": "2026-12-08"
     },
     {
       "id": "03bde6b9cef7",
@@ -62,18 +62,6 @@
       "first_seen": "2026-12-04"
     },
     {
-      "id": "7376a0529102",
-      "title": "Teller - 18937",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18937%2C9%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-12-03"
-    },
-    {
       "id": "1c275edac974",
       "title": "Teller - Part Time",
       "district": "First National Bank",
@@ -120,18 +108,6 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-11-05"
-    },
-    {
-      "id": "5e8afea48e52",
-      "title": "ADMINISTRATIVE ASSISTANT - LIBRARY",
-      "district": "City of Ponca City",
-      "location": "Ponca City, OK",
-      "url": "https://www.poncacityok.gov/Jobs.aspx?UniqueId=76&From=All&CommunityJobs=False&JobID=ADMINISTRATIVE-ASSISTANT-LIBRARY-101",
-      "platform": "CivicEngage",
-      "category": "community",
-      "match_reason": "administrative assistant",
-      "posted_date": "",
-      "first_seen": "2026-10-21"
     },
     {
       "id": "30c9c6b4e911",
