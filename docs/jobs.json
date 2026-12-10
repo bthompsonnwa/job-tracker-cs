@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T23:24",
+  "last_updated": "2026-12-10T02:43",
   "jobs": [
     {
       "id": "67357a2e5a77",
@@ -10,7 +10,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted Today",
+      "posted_date": "Posted Yesterday",
       "first_seen": "2026-12-08"
     },
     {
@@ -22,7 +22,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "dispatch",
-      "posted_date": "Posted Today",
+      "posted_date": "Posted Yesterday",
       "first_seen": "2026-12-08"
     },
     {
@@ -34,7 +34,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "dispatch",
-      "posted_date": "Posted Today",
+      "posted_date": "Posted Yesterday",
       "first_seen": "2026-12-08"
     },
     {
@@ -46,18 +46,6 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted Today",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "18cb677c5b75",
-      "title": "OSD/Cargo Claims Specialist",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate E",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-E/Cargo-Claims-Examiner-I_00648686",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "claims specialist",
       "posted_date": "Posted Yesterday",
       "first_seen": "2026-12-08"
     },
