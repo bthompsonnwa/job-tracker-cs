@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-10T02:43",
+  "last_updated": "2026-12-11T05:37",
   "jobs": [
+    {
+      "id": "69bef458e18f",
+      "title": "Call Center Support I",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate B & C",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Call-Center-Support-I_00655270",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "call center",
+      "posted_date": "Posted Today",
+      "first_seen": "2026-12-11"
+    },
     {
       "id": "67357a2e5a77",
       "title": "Customer Experience Account Manager",
@@ -10,7 +22,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted Yesterday",
+      "posted_date": "Posted 2 Days Ago",
       "first_seen": "2026-12-08"
     },
     {
@@ -22,7 +34,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "dispatch",
-      "posted_date": "Posted Yesterday",
+      "posted_date": "Posted 2 Days Ago",
       "first_seen": "2026-12-08"
     },
     {
@@ -34,19 +46,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "dispatch",
-      "posted_date": "Posted Yesterday",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "29826ab0a0ac",
-      "title": "Customer Experience Support",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate A & Marketing",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Customer-Experience-Support_00643163",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "customer experience",
-      "posted_date": "Posted Yesterday",
+      "posted_date": "Posted 2 Days Ago",
       "first_seen": "2026-12-08"
     },
     {
