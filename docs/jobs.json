@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T05:33",
+  "last_updated": "2026-12-13T04:09",
   "jobs": [
     {
       "id": "67357a2e5a77",
@@ -10,7 +10,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted Today",
+      "posted_date": "Posted Yesterday",
       "first_seen": "2026-12-08"
     },
     {
@@ -22,7 +22,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "call center",
-      "posted_date": "Posted Yesterday",
+      "posted_date": "Posted 2 Days Ago",
       "first_seen": "2026-12-11"
     },
     {
@@ -132,18 +132,6 @@
       "match_reason": "receptionist",
       "posted_date": "",
       "first_seen": "2026-12-04"
-    },
-    {
-      "id": "c7a65acf33e1",
-      "title": "Administrative Assistant III",
-      "district": "UAF",
-      "location": "Fayetteville, AR",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAF_External_Career_Site/job/Fayetteville-AR/Administrative-Assistant-III_R0094495-1",
-      "platform": "Workday",
-      "category": "community",
-      "match_reason": "administrative assistant",
-      "posted_date": "Posted Today",
-      "first_seen": "2026-12-12"
     }
   ],
   "sources": [
