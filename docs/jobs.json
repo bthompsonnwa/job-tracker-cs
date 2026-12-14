@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T04:09",
+  "last_updated": "2026-12-14T03:34",
   "jobs": [
     {
       "id": "67357a2e5a77",
@@ -10,7 +10,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted Yesterday",
+      "posted_date": "Posted 2 Days Ago",
       "first_seen": "2026-12-08"
     },
     {
@@ -22,7 +22,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "call center",
-      "posted_date": "Posted 2 Days Ago",
+      "posted_date": "Posted 3 Days Ago",
       "first_seen": "2026-12-11"
     },
     {
@@ -96,18 +96,6 @@
       "match_reason": "dispatch",
       "posted_date": "",
       "first_seen": "2026-12-04"
-    },
-    {
-      "id": "54080e010b43",
-      "title": "Dispatcher I (Shift: 2pm-10pm) 2026 - 03197",
-      "district": "Fayetteville (City)",
-      "location": "Fayetteville, AR",
-      "url": "https://www.governmentjobs.com/careers/fayettevillear/jobs/5549129/dispatcher-i-shift-2pm-10pm-2026-03197",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "dispatch",
-      "posted_date": "",
-      "first_seen": "2026-12-03"
     },
     {
       "id": "e352c089f58b",
