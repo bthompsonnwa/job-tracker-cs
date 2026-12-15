@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-12-14T03:34",
+  "last_updated": "2026-12-15T09:50",
   "jobs": [
+    {
+      "id": "0c65a1bca89e",
+      "title": "Compliance Coordinator I - Human Resources",
+      "district": "ArcBest",
+      "location": "Fort Smith, AR",
+      "url": "https://careers.arcb.com/careersmarketplace/JobDetail/Fort-Smith-United-States-Compliance-Coordinator-I-Human-Resources/29799",
+      "platform": "CareersMarketplace",
+      "category": "freight",
+      "match_reason": "compliance coordinator",
+      "posted_date": "",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "29826ab0a0ac",
+      "title": "Customer Experience Support",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate A & Marketing",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Customer-Experience-Support_00643163",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "customer experience",
+      "posted_date": "Posted Yesterday",
+      "first_seen": "2026-12-15"
+    },
     {
       "id": "67357a2e5a77",
       "title": "Customer Experience Account Manager",
@@ -10,7 +34,7 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted 2 Days Ago",
+      "posted_date": "Posted 4 Days Ago",
       "first_seen": "2026-12-08"
     },
     {
@@ -22,20 +46,44 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "call center",
-      "posted_date": "Posted 3 Days Ago",
+      "posted_date": "Posted 5 Days Ago",
       "first_seen": "2026-12-11"
     },
     {
-      "id": "346028bf9702",
-      "title": "Teller (Floater) - 19006",
+      "id": "f8ade01d2da0",
+      "title": "Teller- Bilingual - 19020",
       "district": "Arvest Bank",
       "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19006%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19020%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
       "platform": "Infor",
       "category": "banking",
       "match_reason": "teller",
       "posted_date": "",
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "859edad4c2dd",
+      "title": "Teller- Bilingual - 19019",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19019%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "f2460b0a28bb",
+      "title": "Teller - Part Time",
+      "district": "First National Bank",
+      "location": "Fort Smith, AR",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731506",
+      "platform": "Paylocity",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-15"
     },
     {
       "id": "1c275edac974",
@@ -108,18 +156,6 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "8ff7abf1367b",
-      "title": "Receptionist/Clerical",
-      "district": "Springdale (City)",
-      "location": "Springdale, AR",
-      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5563602/receptionist-clerical",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "receptionist",
-      "posted_date": "",
-      "first_seen": "2026-12-04"
     }
   ],
   "sources": [
