@@ -1,17 +1,29 @@
 {
-  "last_updated": "2026-12-15T09:50",
+  "last_updated": "2026-12-16T05:47",
   "jobs": [
     {
-      "id": "0c65a1bca89e",
-      "title": "Compliance Coordinator I - Human Resources",
+      "id": "25d0ee8c8f65",
+      "title": "Data Analyst I - Financial Services",
       "district": "ArcBest",
       "location": "Fort Smith, AR",
-      "url": "https://careers.arcb.com/careersmarketplace/JobDetail/Fort-Smith-United-States-Compliance-Coordinator-I-Human-Resources/29799",
+      "url": "https://careers.arcb.com/careersmarketplace/JobDetail/Fort-Smith-Arkansas-United-States-Data-Analyst-I-Financial-Services/30071",
       "platform": "CareersMarketplace",
       "category": "freight",
-      "match_reason": "compliance coordinator",
+      "match_reason": "financial services",
       "posted_date": "",
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "27ab3f58b346",
+      "title": "Customer Experience Account Manager",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate B & C",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Account-Manager_00656395",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "customer experience",
+      "posted_date": "Posted Today",
+      "first_seen": "2026-12-16"
     },
     {
       "id": "29826ab0a0ac",
@@ -26,18 +38,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "67357a2e5a77",
-      "title": "Customer Experience Account Manager",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate B & C",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Account-Manager_00655557",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "customer experience",
-      "posted_date": "Posted 4 Days Ago",
-      "first_seen": "2026-12-08"
-    },
-    {
       "id": "69bef458e18f",
       "title": "Call Center Support I",
       "district": "J.B. Hunt",
@@ -48,6 +48,30 @@
       "match_reason": "call center",
       "posted_date": "Posted 5 Days Ago",
       "first_seen": "2026-12-11"
+    },
+    {
+      "id": "fe88f2b12c9b",
+      "title": "Teller (Floater) - 19029",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19029%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "a6d09409083d",
+      "title": "Teller - 19022",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19022%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-16"
     },
     {
       "id": "f8ade01d2da0",
