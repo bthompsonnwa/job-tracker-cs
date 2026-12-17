@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T21:01",
+  "last_updated": "2026-12-17T17:55",
   "jobs": [
     {
       "id": "25d0ee8c8f65",
@@ -14,6 +14,18 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "5415abb0d486",
+      "title": "Nights Security Operations Coordinator I",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate B & C",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Nights-Security-Operations-Coordinator-I_00656342-1",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "operations coordinator",
+      "posted_date": "Posted Yesterday",
+      "first_seen": "2026-12-17"
+    },
+    {
       "id": "27ab3f58b346",
       "title": "Customer Experience Account Manager",
       "district": "J.B. Hunt",
@@ -22,20 +34,8 @@
       "platform": "Workday",
       "category": "freight",
       "match_reason": "customer experience",
-      "posted_date": "Posted Yesterday",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "29826ab0a0ac",
-      "title": "Customer Experience Support",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate A & Marketing",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Customer-Experience-Support_00643163",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "customer experience",
       "posted_date": "Posted 2 Days Ago",
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-16"
     },
     {
       "id": "fe88f2b12c9b",
@@ -62,28 +62,16 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "f8ade01d2da0",
-      "title": "Teller- Bilingual - 19020",
+      "id": "1fbf353f1262",
+      "title": "Teller (Floater) - 18871",
       "district": "Arvest Bank",
       "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19020%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18871%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
       "platform": "Infor",
       "category": "banking",
       "match_reason": "teller",
       "posted_date": "",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "859edad4c2dd",
-      "title": "Teller- Bilingual - 19019",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19019%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-17"
     },
     {
       "id": "f2460b0a28bb",
@@ -144,90 +132,6 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-11-05"
-    },
-    {
-      "id": "f70b89581bbf",
-      "title": "Dispatcher I (Shift: 10pm-6am) 2026 - 03203",
-      "district": "Fayetteville (City)",
-      "location": "Fayetteville, AR",
-      "url": "https://www.governmentjobs.com/careers/fayettevillear/jobs/5568609/dispatcher-i-shift-10pm-6am-2026-03203",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "dispatch",
-      "posted_date": "",
-      "first_seen": "2026-12-04"
-    },
-    {
-      "id": "e352c089f58b",
-      "title": "Front Desk - Part Time",
-      "district": "Springdale (City)",
-      "location": "Springdale, AR",
-      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5503203/front-desk-part-time",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "front desk",
-      "posted_date": "",
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "0949bf43577c",
-      "title": "IT Executive Support Specialist",
-      "district": "UAF",
-      "location": "Fayetteville, AR",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAF_External_Career_Site/job/Fayetteville-AR/IT-Executive-Support-Specialist_R0094855",
-      "platform": "Workday",
-      "category": "community",
-      "match_reason": "support specialist",
-      "posted_date": "Posted Yesterday",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "c7a65acf33e1",
-      "title": "Administrative Assistant III",
-      "district": "UAF",
-      "location": "Fayetteville, AR",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAF_External_Career_Site/job/Fayetteville-AR/Administrative-Assistant-III_R0094495-1",
-      "platform": "Workday",
-      "category": "community",
-      "match_reason": "administrative assistant",
-      "posted_date": "Posted 5 Days Ago",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "f4a3cba75258",
-      "title": "Administrative Coordinator",
-      "district": "UAMS (NWA campuses)",
-      "location": "UAMS - NWA",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Administrative-Coordinator_R0094485",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "administrative coordinator",
-      "posted_date": "Posted 6 Days Ago",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "a71916046667",
-      "title": "GME Program Coordinator",
-      "district": "UAMS (NWA campuses)",
-      "location": "UAMS",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/GME-Program-Coordinator_R0094208",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "program coordinator",
-      "posted_date": "Posted 22 Days Ago",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "65cb0cfb1983",
-      "title": "Account Service Representative Senior",
-      "district": "AR Blue Cross",
-      "location": "Northwest Arkansas Corporate Building",
-      "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Northwest-Arkansas-Corporate-Building/Marketing-Service-Representative-Senior_R0013850",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "service representative",
-      "posted_date": "Posted 30+ Days Ago",
-      "first_seen": "2026-12-16"
     }
   ],
   "sources": [
