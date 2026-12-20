@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T16:53",
+  "last_updated": "2026-12-20T17:05",
   "jobs": [
     {
       "id": "25d0ee8c8f65",
@@ -86,18 +86,6 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "03bde6b9cef7",
-      "title": "Teller (Bilingual) - 18978",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18978%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-12-18"
-    },
-    {
       "id": "f2460b0a28bb",
       "title": "Teller - Part Time",
       "district": "First National Bank",
@@ -144,6 +132,30 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-11-05"
+    },
+    {
+      "id": "f70b89581bbf",
+      "title": "Dispatcher I (Shift: 10pm-6am) 2026 - 03203",
+      "district": "Fayetteville (City)",
+      "location": "Fayetteville, AR",
+      "url": "https://www.governmentjobs.com/careers/fayettevillear/jobs/5568609/dispatcher-i-shift-10pm-6am-2026-03203",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "dispatch",
+      "posted_date": "",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "e352c089f58b",
+      "title": "Front Desk - Part Time",
+      "district": "Springdale (City)",
+      "location": "Springdale, AR",
+      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5503203/front-desk-part-time",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "front desk",
+      "posted_date": "",
+      "first_seen": "2026-12-20"
     }
   ],
   "sources": [
