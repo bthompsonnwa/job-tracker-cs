@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-20T17:05",
+  "last_updated": "2026-12-21T20:59",
   "jobs": [
+    {
+      "id": "a455a9289b05",
+      "title": "Customer Support Coordinator - Enterprise",
+      "district": "ArcBest",
+      "location": "Fort Smith, AR",
+      "url": "https://careers.arcb.com/careersmarketplace/JobDetail/Fort-Smith-Arkansas-United-States-Customer-Support-Coordinator-Enterprise/30038",
+      "platform": "CareersMarketplace",
+      "category": "freight",
+      "match_reason": "customer support",
+      "posted_date": "",
+      "first_seen": "2026-12-21"
+    },
     {
       "id": "25d0ee8c8f65",
       "title": "Data Analyst I - Financial Services",
@@ -12,6 +24,18 @@
       "match_reason": "financial services",
       "posted_date": "",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "1794ade9a2a3",
+      "title": "Teller - 19030",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19030%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-21"
     },
     {
       "id": "4557542cb572",
@@ -74,18 +98,6 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "a6d09409083d",
-      "title": "Teller - 19022",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19022%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-12-16"
-    },
-    {
       "id": "f2460b0a28bb",
       "title": "Teller - Part Time",
       "district": "First National Bank",
@@ -122,8 +134,8 @@
       "first_seen": "2026-10-01"
     },
     {
-      "id": "cc82b0d4007b",
-      "title": "(2)Part-Time Recreation Worker I/II/III- Front Desk",
+      "id": "137c9dcb2699",
+      "title": "(2) Part-Time Recreation Worker I/II/III- Front Desk",
       "district": "Bentonville (City)",
       "location": "Bentonville, AR",
       "url": "https://bentonvillear.bamboohr.com/careers/1298",
@@ -131,7 +143,7 @@
       "category": "community",
       "match_reason": "front desk",
       "posted_date": "",
-      "first_seen": "2026-11-05"
+      "first_seen": "2026-12-21"
     },
     {
       "id": "f70b89581bbf",
