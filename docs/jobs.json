@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-23T18:58",
+  "last_updated": "2026-12-24T18:32",
   "jobs": [
+    {
+      "id": "21ee2cc77544",
+      "title": "Customer Support Coordinator - 3PL",
+      "district": "ArcBest",
+      "location": "Fort Smith, AR",
+      "url": "https://careers.arcb.com/careersmarketplace/JobDetail/Fort-Smith-Arkansas-United-States-Customer-Support-Coordinator-3PL/30266",
+      "platform": "CareersMarketplace",
+      "category": "freight",
+      "match_reason": "customer support",
+      "posted_date": "",
+      "first_seen": "2026-12-24"
+    },
     {
       "id": "a455a9289b05",
       "title": "Customer Support Coordinator - Enterprise",
@@ -26,16 +38,16 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "1794ade9a2a3",
-      "title": "Teller - 19030",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19030%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-12-21"
+      "id": "ab461b7e18f1",
+      "title": "Sr Casualty Claims Specialist",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate E",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-E/Sr-Casualty-Claims-Intake-Representative_00629619",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "claims specialist",
+      "posted_date": "Posted 2 Days Ago",
+      "first_seen": "2026-12-24"
     },
     {
       "id": "4557542cb572",
@@ -86,6 +98,18 @@
       "first_seen": "2026-12-23"
     },
     {
+      "id": "03bde6b9cef7",
+      "title": "Teller (Bilingual) - 18978",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18978%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-24"
+    },
+    {
       "id": "f2460b0a28bb",
       "title": "Teller - Part Time",
       "district": "First National Bank",
@@ -132,6 +156,42 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-12-21"
+    },
+    {
+      "id": "f70b89581bbf",
+      "title": "Dispatcher I (Shift: 10pm-6am) 2026 - 03203",
+      "district": "Fayetteville (City)",
+      "location": "Fayetteville, AR",
+      "url": "https://www.governmentjobs.com/careers/fayettevillear/jobs/5568609/dispatcher-i-shift-10pm-6am-2026-03203",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "dispatch",
+      "posted_date": "",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "e352c089f58b",
+      "title": "Front Desk - Part Time",
+      "district": "Springdale (City)",
+      "location": "Springdale, AR",
+      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5503203/front-desk-part-time",
+      "platform": "GovernmentJobs",
+      "category": "community",
+      "match_reason": "front desk",
+      "posted_date": "",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "6410d57d650a",
+      "title": "Insurance Verification Specialist I",
+      "district": "UAMS (NWA campuses)",
+      "location": "2 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Insurance-Verification-Specialist-I_R0095024-1",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "insurance verification",
+      "posted_date": "Posted 7 Days Ago",
+      "first_seen": "2026-12-24"
     }
   ],
   "sources": [
