@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T18:32",
+  "last_updated": "2026-12-25T18:34",
   "jobs": [
     {
       "id": "21ee2cc77544",
@@ -36,18 +36,6 @@
       "match_reason": "financial services",
       "posted_date": "",
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "ab461b7e18f1",
-      "title": "Sr Casualty Claims Specialist",
-      "district": "J.B. Hunt",
-      "location": "Lowell, AR - JB Hunt Corporate E",
-      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-E/Sr-Casualty-Claims-Intake-Representative_00629619",
-      "platform": "Workday",
-      "category": "freight",
-      "match_reason": "claims specialist",
-      "posted_date": "Posted 2 Days Ago",
-      "first_seen": "2026-12-24"
     },
     {
       "id": "4557542cb572",
@@ -179,18 +167,6 @@
       "category": "community",
       "match_reason": "front desk",
       "posted_date": "",
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "6410d57d650a",
-      "title": "Insurance Verification Specialist I",
-      "district": "UAMS (NWA campuses)",
-      "location": "2 Locations",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Insurance-Verification-Specialist-I_R0095024-1",
-      "platform": "Workday",
-      "category": "healthcare",
-      "match_reason": "insurance verification",
-      "posted_date": "Posted 7 Days Ago",
       "first_seen": "2026-12-24"
     }
   ],
