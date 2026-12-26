@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T18:34",
+  "last_updated": "2026-12-26T17:33",
   "jobs": [
     {
       "id": "21ee2cc77544",
@@ -36,6 +36,18 @@
       "match_reason": "financial services",
       "posted_date": "",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "ab461b7e18f1",
+      "title": "Sr Casualty Claims Specialist",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate E",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-E/Sr-Casualty-Claims-Intake-Representative_00629619",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "claims specialist",
+      "posted_date": "Posted 4 Days Ago",
+      "first_seen": "2026-12-26"
     },
     {
       "id": "4557542cb572",
@@ -96,6 +108,18 @@
       "match_reason": "teller",
       "posted_date": "",
       "first_seen": "2026-12-24"
+    },
+    {
+      "id": "386d4db96bd9",
+      "title": "Teller - 18979",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18979%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-26"
     },
     {
       "id": "f2460b0a28bb",
