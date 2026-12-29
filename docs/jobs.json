@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T22:14",
+  "last_updated": "2026-12-29T19:49",
   "jobs": [
     {
       "id": "21ee2cc77544",
@@ -26,28 +26,16 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "4557542cb572",
-      "title": "Teller - 19039",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19039%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-12-19"
-    },
-    {
-      "id": "f01e0914a409",
-      "title": "Teller - 19033",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19033%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-12-19"
+      "id": "ab461b7e18f1",
+      "title": "Sr Casualty Claims Specialist",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate E",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-E/Sr-Casualty-Claims-Intake-Representative_00629619",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "claims specialist",
+      "posted_date": "Posted 7 Days Ago",
+      "first_seen": "2026-12-29"
     },
     {
       "id": "f8ade01d2da0",
@@ -72,6 +60,18 @@
       "match_reason": "teller",
       "posted_date": "",
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "03bde6b9cef7",
+      "title": "Teller (Bilingual) - 18978",
+      "district": "Arvest Bank",
+      "location": "",
+      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C18978%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
+      "platform": "Infor",
+      "category": "banking",
+      "match_reason": "teller",
+      "posted_date": "",
+      "first_seen": "2026-12-29"
     },
     {
       "id": "28da52523676",
@@ -132,6 +132,78 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-12-24"
+    },
+    {
+      "id": "6410d57d650a",
+      "title": "Insurance Verification Specialist I",
+      "district": "UAMS (NWA campuses)",
+      "location": "2 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Insurance-Verification-Specialist-I_R0095024-1",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "insurance verification",
+      "posted_date": "Posted 12 Days Ago",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "7d7b840175cf",
+      "title": "Administrative Coordinator",
+      "district": "UAMS (NWA campuses)",
+      "location": "UAMS",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Administrative-Coordinator_R0095240",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "administrative coordinator",
+      "posted_date": "Posted Today",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "c534b554a109",
+      "title": "Administrative Coordinator",
+      "district": "UAMS (NWA campuses)",
+      "location": "UAMS",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Administrative-Coordinator_R0095216",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "administrative coordinator",
+      "posted_date": "Posted Today",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "b394dca1d70f",
+      "title": "Patient Representative (TRM Northwest, AR)",
+      "district": "UAMS (NWA campuses)",
+      "location": "3 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Patient-Representative--TRM-Northwest--AR-_R0095157",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "patient representative",
+      "posted_date": "Posted Yesterday",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "8174826764e0",
+      "title": "Patient Representative (Northwest, AR)",
+      "district": "UAMS (NWA campuses)",
+      "location": "3 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Patient-Representative--Northwest--AR-_R0093856-2",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "patient representative",
+      "posted_date": "Posted Yesterday",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "65cb0cfb1983",
+      "title": "Account Service Representative Senior",
+      "district": "AR Blue Cross",
+      "location": "Northwest Arkansas Corporate Building",
+      "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Northwest-Arkansas-Corporate-Building/Marketing-Service-Representative-Senior_R0013850",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "service representative",
+      "posted_date": "Posted 30+ Days Ago",
+      "first_seen": "2026-12-29"
     }
   ],
   "sources": [
