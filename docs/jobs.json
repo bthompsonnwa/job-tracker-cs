@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:22",
+  "last_updated": "2026-12-31T19:43",
   "jobs": [
     {
       "id": "21ee2cc77544",
@@ -50,30 +50,6 @@
       "first_seen": "2026-12-30"
     },
     {
-      "id": "f8ade01d2da0",
-      "title": "Teller- Bilingual - 19020",
-      "district": "Arvest Bank",
-      "location": "",
-      "url": "https://CSS-ARVEST-PRD.INFORCLOUDSUITE.COM:443/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28ARV%2C19020%2C1%29.JobPostingDisplayNav?csk.HROrganization=ARV&csk.JobBoard=EXTERNAL&web10x=true",
-      "platform": "Infor",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-12-23"
-    },
-    {
-      "id": "28da52523676",
-      "title": "Teller",
-      "district": "First National Bank",
-      "location": "Fort Smith, AR",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4528646",
-      "platform": "Paylocity",
-      "category": "banking",
-      "match_reason": "teller",
-      "posted_date": "",
-      "first_seen": "2026-10-09"
-    },
-    {
       "id": "591e30eff5b7",
       "title": "Teller",
       "district": "First National Bank",
@@ -120,6 +96,66 @@
       "match_reason": "front desk",
       "posted_date": "",
       "first_seen": "2026-12-24"
+    },
+    {
+      "id": "7e9fe2861fa4",
+      "title": "Administrative Specialist III (Kids First, Pocahontas, AR)",
+      "district": "UAMS (NWA campuses)",
+      "location": "2 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Administrative-Specialist-III--Kids-First--Pocahontas--AR-_R0095042",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "administrative specialist",
+      "posted_date": "Posted 2 Days Ago",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "7d7b840175cf",
+      "title": "Administrative Coordinator",
+      "district": "UAMS (NWA campuses)",
+      "location": "UAMS",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Administrative-Coordinator_R0095240",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "administrative coordinator",
+      "posted_date": "Posted 2 Days Ago",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "c534b554a109",
+      "title": "Administrative Coordinator",
+      "district": "UAMS (NWA campuses)",
+      "location": "UAMS",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS/Administrative-Coordinator_R0095216",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "administrative coordinator",
+      "posted_date": "Posted 2 Days Ago",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "b394dca1d70f",
+      "title": "Patient Representative (TRM Northwest, AR)",
+      "district": "UAMS (NWA campuses)",
+      "location": "3 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Patient-Representative--TRM-Northwest--AR-_R0095157",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "patient representative",
+      "posted_date": "Posted 3 Days Ago",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "8174826764e0",
+      "title": "Patient Representative (Northwest, AR)",
+      "district": "UAMS (NWA campuses)",
+      "location": "3 Locations",
+      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAMS_All_Careers/job/UAMS---NWA/Patient-Representative--Northwest--AR-_R0093856-2",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "patient representative",
+      "posted_date": "Posted 3 Days Ago",
+      "first_seen": "2026-12-31"
     }
   ],
   "sources": [
