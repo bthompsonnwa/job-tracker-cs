@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T19:43",
+  "last_updated": "2027-01-01T19:40",
   "jobs": [
     {
       "id": "21ee2cc77544",
@@ -24,6 +24,30 @@
       "match_reason": "financial services",
       "posted_date": "",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "4f06e31e1ec8",
+      "title": "Customer Experience Representative",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate B & C",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Customer-Experience-Representative_00658104-1",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "customer experience",
+      "posted_date": "Posted 2 Days Ago",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "c10e3c434c2e",
+      "title": "Customer Experience Representative II",
+      "district": "J.B. Hunt",
+      "location": "Lowell, AR - JB Hunt Corporate A & Marketing",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/en-US/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Customer-Experience-Representative-II_00654918",
+      "platform": "Workday",
+      "category": "freight",
+      "match_reason": "customer experience",
+      "posted_date": "Posted 3 Days Ago",
+      "first_seen": "2027-01-01"
     },
     {
       "id": "bded69adb034",
@@ -86,18 +110,6 @@
       "first_seen": "2026-12-24"
     },
     {
-      "id": "e352c089f58b",
-      "title": "Front Desk - Part Time",
-      "district": "Springdale (City)",
-      "location": "Springdale, AR",
-      "url": "https://www.governmentjobs.com/careers/springdalear/jobs/5503203/front-desk-part-time",
-      "platform": "GovernmentJobs",
-      "category": "community",
-      "match_reason": "front desk",
-      "posted_date": "",
-      "first_seen": "2026-12-24"
-    },
-    {
       "id": "7e9fe2861fa4",
       "title": "Administrative Specialist III (Kids First, Pocahontas, AR)",
       "district": "UAMS (NWA campuses)",
@@ -106,7 +118,7 @@
       "platform": "Workday",
       "category": "healthcare",
       "match_reason": "administrative specialist",
-      "posted_date": "Posted 2 Days Ago",
+      "posted_date": "Posted 3 Days Ago",
       "first_seen": "2026-12-31"
     },
     {
@@ -118,7 +130,7 @@
       "platform": "Workday",
       "category": "healthcare",
       "match_reason": "administrative coordinator",
-      "posted_date": "Posted 2 Days Ago",
+      "posted_date": "Posted 3 Days Ago",
       "first_seen": "2026-12-31"
     },
     {
@@ -130,7 +142,7 @@
       "platform": "Workday",
       "category": "healthcare",
       "match_reason": "administrative coordinator",
-      "posted_date": "Posted 2 Days Ago",
+      "posted_date": "Posted 3 Days Ago",
       "first_seen": "2026-12-31"
     },
     {
@@ -142,7 +154,7 @@
       "platform": "Workday",
       "category": "healthcare",
       "match_reason": "patient representative",
-      "posted_date": "Posted 3 Days Ago",
+      "posted_date": "Posted 4 Days Ago",
       "first_seen": "2026-12-31"
     },
     {
@@ -154,8 +166,32 @@
       "platform": "Workday",
       "category": "healthcare",
       "match_reason": "patient representative",
-      "posted_date": "Posted 3 Days Ago",
+      "posted_date": "Posted 4 Days Ago",
       "first_seen": "2026-12-31"
+    },
+    {
+      "id": "a21f1502619f",
+      "title": "Claims Specialist I",
+      "district": "AR Blue Cross",
+      "location": "2 Locations",
+      "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Arkansas-Remote/Claims-Specialist-I_R0013928",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "claims specialist",
+      "posted_date": "Posted Yesterday",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "65cb0cfb1983",
+      "title": "Account Service Representative Senior",
+      "district": "AR Blue Cross",
+      "location": "Northwest Arkansas Corporate Building",
+      "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Northwest-Arkansas-Corporate-Building/Marketing-Service-Representative-Senior_R0013850",
+      "platform": "Workday",
+      "category": "healthcare",
+      "match_reason": "service representative",
+      "posted_date": "Posted 30+ Days Ago",
+      "first_seen": "2027-01-01"
     }
   ],
   "sources": [
